@@ -37,3 +37,5 @@ ime.sleep(3)
 pyautogui.hotkey('ctrl', 'v')
 time.sleep(3)
 pyautogui.press('left', presses=2)
+
+#https://pergamumweb.com.br/pergamumweb_ifc/home_geral/index.jsp
